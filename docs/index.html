@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>First Snow · 初雪 — A short film by @serge_ai_lab</title>
+  <meta name="description" content="A snowflake drifts through an open window. Something stirs beneath the floorboards. A 28-second Christmas film with an original score.">
+  <meta name="theme-color" content="#0b161b">
+  <link rel="canonical" href="https://sergepoliakov.github.io/first-snow/">
+  <meta property="og:type" content="video.other">
+  <meta property="og:title" content="First Snow · 初雪">
+  <meta property="og:description" content="A 28-second Christmas film by @serge_ai_lab. Play with sound.">
+  <meta property="og:url" content="https://sergepoliakov.github.io/first-snow/">
+  <meta property="og:image" content="https://sergepoliakov.github.io/first-snow/poster.jpg">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1920">
+  <meta property="og:image:alt" content="A Christmas tree with a gold star and red silk ribbon beside a snowy window.">
+  <meta property="og:video" content="https://sergepoliakov.github.io/first-snow/first-snow.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <meta property="og:video:width" content="1080">
+  <meta property="og:video:height" content="1920">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@serge_ai_lab">
+  <link rel="icon" type="image/svg+xml" href="crystal.svg">
+  <link rel="stylesheet" href="film.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="mark"><img src="crystal.svg" width="38" height="38" alt=""><span lang="zh-Hans">初雪</span><span class="line"></span><span>28 seconds</span></div>
+    <h1>First <em>Snow</em></h1>
+    <p class="logline">A snowflake drifts through an open window. Something stirs beneath the floorboards.</p>
+    <p class="credit">A film by <a href="https://x.com/serge_ai_lab/status/2136430999345262708">@serge_ai_lab</a></p>
+  </header>
+  <section class="screen" aria-label="Watch First Snow">
+    <video id="film" controls loop playsinline preload="metadata" poster="poster.jpg" width="1080" height="1920" aria-label="First Snow. A Christmas tree grows through the floor, wraps itself in silk and lights up. Instrumental music and effects, no dialogue." aria-describedby="description">
+      <source src="first-snow.mp4" type="video/mp4">
+      <a href="first-snow.mp4">Watch the film in MP4 format</a>
+    </video>
+    <button type="button" id="play" hidden aria-controls="film">
+      <span><svg viewBox="0 0 18 20" width="13" height="15" aria-hidden="true"><path d="M1 2Q1 0 3 1L17 9Q18.5 10 17 11L3 19Q1 20 1 18Z" fill="currentColor"/></svg>Play with sound</span>
+    </button>
+    <p id="problem" role="status" hidden>Having trouble playing? <a href="first-snow.mp4">Open the MP4</a></p>
+  </section>
+  <nav aria-label="Film resources">
+    <a href="prompts.txt">Prompts</a>
+    <a href="https://github.com/sergepoliakov/first-snow">GitHub</a>
+    <a href="first-snow.mp4">MP4</a>
+  </nav>
+  <p class="sr" id="description">Cold wind and strings rise as an ice crystal enters the room. Wood cracks and the tree unfolds. The music falls quiet. A click, rising bells and a warm orchestra accompany the lights and jumping gifts. The camera moves into a red glass ornament and returns to the ice crystal.</p>
+</main>
+<script>
+  const film = document.getElementById('film');
+  const play = document.getElementById('play');
+  const problem = document.getElementById('problem');
+  function nativeControls() {
+    play.hidden = true;
+    film.controls = true;
+  }
+  function fallback() {
+    nativeControls();
+    problem.hidden = false;
+  }
+  if (film.error) {
+    fallback();
+  } else {
+    film.controls = false;
+    play.hidden = false;
+  }
+  play.addEventListener('click', async () => {
+    film.muted = false;
+    nativeControls();
+    try {
+      await film.play();
+    } catch {
+      fallback();
+    }
+  });
+  film.addEventListener('playing', () => {
+    nativeControls();
+    problem.hidden = true;
+  });
+  film.addEventListener('error', fallback);
+  film.querySelector('source').addEventListener('error', fallback);
+</script>
+</body>
+</html>

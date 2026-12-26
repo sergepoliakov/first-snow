@@ -1,0 +1,137 @@
+FIRST SNOW  /  初雪
+A 28-second film by @serge_ai_lab
+
+Watch   https://sergepoliakov.github.io/first-snow/
+Source  https://github.com/sergepoliakov/first-snow
+
+
+THE BRIEF
+
+Follow a single snow crystal through the open window of my living room. For the first thirteen seconds, make the audience wonder what is trying to get in. Let the first light on the tree change the meaning of everything they just saw.
+
+Tell the story without dialogue. End inside the reflection of a red glass ornament, looking at the same snow crystal that opened the film.
+
+
+DIRECTING PROMPTS
+
+I made this film with GPT-6.3 Astra in OpenAI Codex, Blender and Unreal Engine 5. The following nine entries are an edited English rendering of my Chinese production messages, in order. They include technical details from the final build. I have omitted private files and linked the outside reference in place of copying its author's prompt. The three audio prompts appear below in their original English.
+
+
+01  Start in a real room
+
+Use the Blender model of my home. Study the light and movement in the Christmas tree animation below. Work out what we can achieve by modeling the tree in Blender and rendering it in Unreal Engine 5. Estimate the time and cost of a few test frames before committing to a full sequence.
+
+Visual reference    https://x.com/athensxbt/status/2136116082091987014
+
+
+02  Adapt the reference
+
+Read the accompanying three.js brief for its ideas about camera movement, growth and the way colored bulbs illuminate a room. Choose the techniques that suit this particular living room. Keep the geometry repeatable so that a change to the lighting can be judged against exactly the same branches.
+
+
+03  Prove the tree in three stills
+
+Work in a copy of the scene. Place a fir beside the window. Hold off on animation until these three views work.
+
+First, show the bare fir from across the room. Its outline should have gaps, uneven tiers and a few tips that turn up into the light.
+
+Next, move in close to the red glass ornament. Show the wire passing over a branch, the metal cap and the curve of the individual needles. The room should be visible in the glass. Spend the extra geometry on the needles closest to the ball.
+
+Finally, step back and switch on the lights. Keep enough of the furniture in focus to recognize the room. Let the background soften as the camera moves closer to the tree. Leave the cats out of this shot.
+
+Once the stills work, test how the floor opens, how the branches unfold and where the gifts will land.
+
+
+04  Make the ornament the way back
+
+Refine the silhouette of the fir, the red ribbon and the light falling on the room. Give the ribbon the fine weave and directional highlights of silk. Roll the gold edges around each fold. Keep the reds rich and the bright bulbs distinct.
+
+Use the restraint of a Leica close-up and the lighting of a Christmas feature film. Move close enough for the curved surface of the red ornament to fill the frame. Find the opening image in its reflection so the film can play in a continuous loop.
+
+
+05  Score the first half as a horror film
+
+Begin under an overcast sky. Keep the room cold. Put a low orchestral tremor under the floorboards, then let the wood creak, split and throw splinters across the room. Give the boards weight. We should hear the difference between a plank breaking and a chip bouncing.
+
+Pull the orchestra away just before the first bulb comes on. Leave a beat of quiet. A small mechanical click and a rising line of bells should carry us from suspense into Christmas. Let the orchestra open up when the star lights.
+
+
+06  Carry the snowfall through the garden
+
+Send large flakes past the open window at different depths. Build up snow on the ground, the top of the wall and the narrow upper surfaces of the iron fence. Leave some metal exposed so the fence still reads clearly against the garden.
+
+
+07  Follow one crystal
+
+Start close enough to see the structure of a single snow crystal. Follow it over the wall and through the open window. Shift focus from the ice to the room as the crystal drops toward the oak floor.
+
+Let the journey determine the running time. Allow more than twenty seconds if the camera needs it. Grade the cold exterior and warm interior together so both belong to one continuous shot.
+
+
+08  Fix the motion after the first screening
+
+The first tree rose like a liquid. Give each main branch a pivot where it meets the trunk. Rotate the side shoots and needles with their parent. Let the lowest branches open first. Add a small amount of spring at the tips as each branch settles.
+
+Remove the sudden change in framing when the lights come on. Check both the camera path and the field of view through that transition.
+
+Fly one continuous length of silk in from the right. Let the leading edge describe an S in the air before it winds around the fir. Every fold and both gold edges must follow the same path in sequence. Keep the ribbon clear of the red glass ball.
+
+Give the presents more lift. Stagger the takeoffs and landings so the boxes have different weights. Preserve the timing of the existing music.
+
+
+09  Rebuild the ice and close the loop
+
+Use the supplied macro photographs to study real snow crystals. Thin the six arms, cut smaller branches into the edges and add growth terraces, tiny trapped grains and translucent facets. As the crystal turns, let separate ridges catch the light.
+
+Use the same crystal at both ends of the film. Match the angle and size of its silhouette in the ornament to the opening shot. Watch the last second run into the first, with sound on.
+
+
+SOUND DESIGN
+
+The three prompts below produced two original instrumental cues and one Foley track. Times within each prompt are relative to that individual recording. The final mix places them on the film timeline and adds wind, bells, impacts, wood chips and room reflections in Python.
+
+
+A  Winter  /  13.5 s
+
+Original instrumental cinematic orchestral horror score. A menacing winter fairy tale in D minor. Intimate ice-cold high bowed glass and single widely spaced celesta notes over very deep bowed bass tremolo, low dissonant strings build a genuinely terrifying sense of an approaching presence. Very spacious stereo soundstage. Crescendo, a short orchestral hit, an accelerating spiral of tense string ostinati, sudden suspended chord vanishing into absolute silence. No vocals, no choir, no percussion beat. Detailed live orchestral recording.
+
+Genres    film score, psychological horror
+
+0–4.9 s    From air, cold lonely three-note music-box motif against menacing sub-bass cellos; sustained low dissonance and high glass.
+
+4.9–6.1 s    Tense swelling brass cluster and violent bass drum accent on the downbeat at 5.75 seconds.
+
+6.1–12.65 s    Fast rising swirls of strings, trembling violins, syncopated low bass pulse, steadily accumulating suspense, held dissonance.
+
+12.65–13.5 s    The orchestra cuts away to silence. No resolution.
+
+
+
+B  Breaking oak  /  6.4 s
+
+Premium isolated stereo Foley recording from only twenty inches away in a still wood room. Several heavy oak floor planks bend under enormous tension, they creak and splinter, suddenly snap and burst up, and scatter woody impacts. Very tactile real wood, thick board resonances, a single violent broadband snap and then distinct individual light chips landing. Detailed low end. Short natural room reflections. Pure sound effects only, no voice, no music, no glass, no electronics.
+
+0–2.4 s    Starts in quiet. Trembling oak floorboard, dry groan under stress with little cracking ticks, increasing tension.
+
+2.4–2.85 s    Sudden explosive violent wood breakup, full bass and piercing layered snapping wood fibers, a violent fast rip.
+
+2.85–6.4 s    Thuds of several separate planks landing, then many small distinct dry splinters scatter and bounce on a wood surface, ending in silence.
+
+
+
+C  Solstice  /  14.5 s
+
+Original joyous Christmas finale cue for a symphonic holiday fantasy film, entirely instrumental, D major, energetic lilting 6/8, dotted quarter = 82. Start immediately with a very clear high bell, celesta and harp pickup. Two seconds in burst into an exuberant big warm romantic orchestra, a memorable sweeping Christmas melody, bright sleigh bells on the pulse, soaring violins, French horns, woodwind runs and sparkling glockenspiel. Majestic, heart-melting, deeply festive and magical. Brilliant stereo orchestral scoring stage with realistic dynamic performance, no singing, no choir. Full resolved cadence, delicate tail.
+
+0–2.2 s    Single high bell, then a rapidly climbing cascade of celesta, harp, woodwinds and sleigh bells, building to a spectacular downbeat.
+
+2.2–11.68 s    Orchestral bloom with an unmistakably festive soaring Christmas theme, big strings and noble horns answering over clear dancing jingle bells.
+
+11.68–14.5 s    Resolve with the melody's last two notes, fading into sparkling high music-box notes and a gentle celesta tail, end in quiet.
+
+
+FINAL MIX AND PICTURE
+
+At 5.78 s, line up the crack with the first lifting boards. Layer two low impacts beneath it and pan the smaller chips across the room. At 13.55 s, place the click. Let ten rising notes trace the light up the tree. At 15.82 s, give the star a low accent beneath the high chime. Bring the wind back as the camera approaches the ornament.
+
+Render 840 portrait frames at 30 fps. Combine four shutter samples per frame. Blend the final fourteen frames into the approach to the opening shot. Check the loop twice, once for the shape of the crystal and once for the continuity of the wind.
